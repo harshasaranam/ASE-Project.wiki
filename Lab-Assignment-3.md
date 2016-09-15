@@ -1,3 +1,5 @@
+![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-3/wireframe-1(fblogin).PNG)
+![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-3/wireframe-3(general%20apis).PNG)
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-3/implementation-1(fblogin).PNG)
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-3/implementation-2(fblogin%20popup).PNG)
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-3/implementation-3(general%20API's).PNG)
