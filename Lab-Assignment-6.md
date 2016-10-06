@@ -15,7 +15,18 @@
 
 6. selecting through gallery
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-6/documentation/Deployment-6.png)
+
 7. image from the gallery is displayed on the signup page
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-6/documentation/Deployment-7.png)
+
 8. gallery image is marked at the maps
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-6/documentation/Deployment-8.png)
+
+signup page
+![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-6/documentation/wireframe-1.PNG)
+
+window popups for opting the image
+![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-6/documentation/wireframe-2.PNG)
+
+image was marked on maps
+![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-6/documentation/wireframe-3.PNG)
