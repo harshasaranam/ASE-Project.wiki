@@ -33,3 +33,13 @@
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-7/documentation/performance-3.PNG)
 
 ![](https://github.com/harshasaranam/ASE-Project/blob/master/Lab-7/documentation/performance-4.PNG)
+
+
+
+
+
+REFERENCES:
+
+* stackoverflow.com
+* ng-cordova.com
+* developers.google.com
